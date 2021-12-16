@@ -1,1 +1,1 @@
-Aqui será inserido um footer em breve.
+Aqui será inserido um footer em breve. (Ou não).
